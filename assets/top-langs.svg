@@ -11,31 +11,31 @@
 <circle cx="30" cy="69.5" r="4" fill="#3572A5"/>
 <text class="label" x="46" y="74">Python</text>
 <rect x="152" y="65.5" width="272" height="6" rx="3" fill="#2f80ed" fill-opacity="0.3"/>
-<rect x="152" y="65.5" width="93.5" height="6" rx="3" fill="#3572A5"/>
-<text class="value" x="470" y="74" text-anchor="end">34.4%</text>
+<rect x="152" y="65.5" width="91.2" height="6" rx="3" fill="#3572A5"/>
+<text class="value" x="470" y="74" text-anchor="end">33.5%</text>
 <circle cx="30" cy="89.5" r="4" fill="#A97BFF"/>
 <text class="label" x="46" y="94">Kotlin</text>
 <rect x="152" y="85.5" width="272" height="6" rx="3" fill="#2f80ed" fill-opacity="0.3"/>
-<rect x="152" y="85.5" width="77.4" height="6" rx="3" fill="#A97BFF"/>
-<text class="value" x="470" y="94" text-anchor="end">28.5%</text>
+<rect x="152" y="85.5" width="69.7" height="6" rx="3" fill="#A97BFF"/>
+<text class="value" x="470" y="94" text-anchor="end">25.6%</text>
 <circle cx="30" cy="109.5" r="4" fill="#f1e05a"/>
 <text class="label" x="46" y="114">JavaScript</text>
 <rect x="152" y="105.5" width="272" height="6" rx="3" fill="#2f80ed" fill-opacity="0.3"/>
-<rect x="152" y="105.5" width="52.8" height="6" rx="3" fill="#f1e05a"/>
-<text class="value" x="470" y="114" text-anchor="end">19.4%</text>
+<rect x="152" y="105.5" width="58.6" height="6" rx="3" fill="#f1e05a"/>
+<text class="value" x="470" y="114" text-anchor="end">21.6%</text>
 <circle cx="30" cy="129.5" r="4" fill="#663399"/>
 <text class="label" x="46" y="134">CSS</text>
 <rect x="152" y="125.5" width="272" height="6" rx="3" fill="#2f80ed" fill-opacity="0.3"/>
-<rect x="152" y="125.5" width="22.1" height="6" rx="3" fill="#663399"/>
-<text class="value" x="470" y="134" text-anchor="end">8.1%</text>
+<rect x="152" y="125.5" width="26.8" height="6" rx="3" fill="#663399"/>
+<text class="value" x="470" y="134" text-anchor="end">9.8%</text>
 <circle cx="30" cy="149.5" r="4" fill="#e34c26"/>
 <text class="label" x="46" y="154">HTML</text>
 <rect x="152" y="145.5" width="272" height="6" rx="3" fill="#2f80ed" fill-opacity="0.3"/>
-<rect x="152" y="145.5" width="12.3" height="6" rx="3" fill="#e34c26"/>
-<text class="value" x="470" y="154" text-anchor="end">4.5%</text>
+<rect x="152" y="145.5" width="13.0" height="6" rx="3" fill="#e34c26"/>
+<text class="value" x="470" y="154" text-anchor="end">4.8%</text>
 <circle cx="30" cy="169.5" r="4" fill="#7355dd"/>
 <text class="label" x="46" y="174">C#</text>
 <rect x="152" y="165.5" width="272" height="6" rx="3" fill="#2f80ed" fill-opacity="0.3"/>
-<rect x="152" y="165.5" width="5.9" height="6" rx="3" fill="#7355dd"/>
-<text class="value" x="470" y="174" text-anchor="end">2.2%</text>
+<rect x="152" y="165.5" width="5.3" height="6" rx="3" fill="#7355dd"/>
+<text class="value" x="470" y="174" text-anchor="end">1.9%</text>
 </svg>
